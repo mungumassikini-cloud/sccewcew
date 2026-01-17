@@ -1,0 +1,9 @@
+
+{
+  "name": "OMNIGENIUS AI",
+  "description": "Plateforme d'IA ultra-avancée créée par Benit Madimba en 2025, utilisant le moteur OpenRouter pour un raisonnement profond et des performances supérieures à ChatGPT.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
